@@ -6,7 +6,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.shiroemons.snapocr</sparkle:bundleIdentifier>
         <item>
             <title>1.2.0</title>
-            <pubDate>Wed, 16 Dec 2026 06:35:09 +0000</pubDate>
+            <pubDate>Wed, 16 Dec 2026 06:46:45 +0000</pubDate>
             <sparkle:version>1.2.0</sparkle:version>
             <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
@@ -34,6 +34,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oJH8SDyTwCs4dYc2D4q3gGs18kM3BQmKpQSQ0CaoKTeiGPBHlpRjMzmJgOqSy+Zp604FGuqzeL7llCd09SjrBw==
+edSignature: g3oxYXpt7h9wzkV80GDXtnUCath8qu6OdtXAa2S3WbAZLh8+mlkuNGi2O56oHStCWGz4ptThIO9F32JuAMOeAg==
 length: 2867
 -->
