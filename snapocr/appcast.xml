@@ -3,24 +3,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>SnapOCR</title>
+        <sparkle:bundleIdentifier>com.shiroemons.snapocr</sparkle:bundleIdentifier>
         <item>
-            <title>1.1.1</title>
-            <pubDate>Fri, 06 Nov 2026 05:55:34 +0000</pubDate>
-            <sparkle:version>1.1.1</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <title>1.2.0</title>
+            <pubDate>Wed, 16 Dec 2026 06:35:09 +0000</pubDate>
+            <sparkle:version>1.2.0</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[SnapOCR now verifies the signature of its update feed. No action is needed.
+            <description sparkle:format="markdown"><![CDATA[**Before updating, back up your OCR history and macOS Keychain together.** SnapOCR encrypts saved text from 1.1.x the first time it opens the history store successfully. Older versions cannot read encrypted entries.
 
-SnapOCR は更新情報（フィード）の署名を検証するようになりました。操作は必要ありません。
+**更新前に、OCR 履歴と macOS のキーチェーンを一緒にバックアップしてください。** v1.2.0 で履歴を初めて正常に読み込むと、1.1.x で保存した本文を暗号化します。暗号化後の履歴は旧版では読めません。
 
+## What's new
 
-**Full Changelog**: https://github.com/shiroemons/snapocr/compare/v1.1.0...v1.1.1
+- Require macOS authentication to open history and hide recent captures in the menu bar.
+- Rotate the history key or use Secure Enclave to restrict access to this Mac. Before moving to another Mac, switch back to Keychain on the original Mac and make a new backup.
+- Automatically clear copied text after 60 seconds if SnapOCR is still running and the clipboard hasn't changed.
+
+## 新機能
+
+- 履歴を開くときに macOS の本人認証を求め、メニューバーの最近の履歴を隠せるようになりました。
+- 履歴の暗号鍵を更新したり、Secure Enclave でこの Mac だけに利用を制限したりできます。別の Mac に移行する場合は、元の Mac でキーチェーンに戻してから再度バックアップしてください。
+- コピーしたテキストを 60 秒後に自動消去できるようになりました。SnapOCR が起動中で、クリップボードの内容が更新されていない場合に消去します。
+
+[Full changelog / 変更一覧](https://github.com/shiroemons/snapocr/compare/v1.1.1...v1.2.0)
+
 ]]></description>
-            <enclosure url="https://github.com/shiroemons/snapocr/releases/download/v1.1.1/SnapOCR.dmg" length="7882512" type="application/octet-stream" sparkle:edSignature="yHbJLHEwzk2LrnDFxanloJWRdvZXOd7SvHPsG2JRVwQJBbMC0M/nT2QHJEZiFPo4y7NTLeH8cLSKlKV2iMr8CQ=="></enclosure>
+            <enclosure url="https://github.com/shiroemons/snapocr/releases/download/v1.2.0/SnapOCR.dmg" length="7720057" type="application/octet-stream" sparkle:edSignature="83nBWLkl2BaxIP0mr8zz9A9BY+Eblsl2qaojm0xHEGKlJYwntT2CpZgtAW3ixtinFWPQvxoAc+qTeHWQaAUfBA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bTueiscKHJGo2q/qq629pzUtRPEztSqb4SJF9DPi78VLoGaKOfDRawcN3+z9gQkXxNS5OrAk2REm+XrkcvPVBw==
-length: 1482
+edSignature: oJH8SDyTwCs4dYc2D4q3gGs18kM3BQmKpQSQ0CaoKTeiGPBHlpRjMzmJgOqSy+Zp604FGuqzeL7llCd09SjrBw==
+length: 2867
 -->
