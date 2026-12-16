@@ -5,22 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>SnapOCR</title>
         <sparkle:bundleIdentifier>com.shiroemons.snapocr</sparkle:bundleIdentifier>
         <item>
-            <title>1.3.0</title>
-            <pubDate>Wed, 16 Dec 2026 12:44:17 +0000</pubDate>
-            <sparkle:version>1.3.0</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <title>1.3.1</title>
+            <pubDate>Wed, 16 Dec 2026 14:35:36 +0000</pubDate>
+            <sparkle:version>1.3.1</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[## What's Changed
-* feat: SnapOCR 全体で Liquid Glass 設定を共有し、文字の視認性を改善 by @shiroemons in https://github.com/shiroemons/snapocr/pull/3
+* fix: メニュー上下の帯と二重の角丸を解消し、文字の視認性を改善 by @shiroemons in https://github.com/shiroemons/snapocr/pull/4
 
 
-**Full Changelog**: https://github.com/shiroemons/snapocr/compare/v1.2.0...v1.3.0
+**Full Changelog**: https://github.com/shiroemons/snapocr/compare/v1.3.0...v1.3.1
 ]]></description>
-            <enclosure url="https://github.com/shiroemons/snapocr/releases/download/v1.3.0/SnapOCR.dmg" length="7782009" type="application/octet-stream" sparkle:edSignature="jQlbj4XgBCcPlqUIphmkxuuTXAP494OclTYe3VdETdKXXR4lgBFJqKZx1R7TstkhAd27+04/MoyuKdH7bD/QBQ=="></enclosure>
+            <enclosure url="https://github.com/shiroemons/snapocr/releases/download/v1.3.1/SnapOCR.dmg" length="7784058" type="application/octet-stream" sparkle:edSignature="nN3QI/mxIHeebyKpASN/SUmSPH4gYVNQ9l/MqNtvjQtsd6jzVnNqmLgJ6UQH6FrrkQzkqtmXn00cbsLqU25IAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OEfWr0LwiSf2PPYlYU/90HtNuoSHl2ADoiwamWlLpqOiddwaOrwVK3rPAAi7AVaxCCwZ7AV9oJnz20i6jWJ0DA==
-length: 1532
+edSignature: goUos2s9zp9gs9ws50CCAnivTvsY6iIkdvkMOBo3mKrSKc6VEEhh4dJNzlHiMBVoVU8m89ZQDSq2grRcEiqrDw==
+length: 1536
 -->
